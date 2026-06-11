@@ -1,0 +1,26 @@
+"use strict";
+let rollNo = [1, 2, 3, 4, 5];
+console.log(rollNo[1]);
+console.log(rollNo);
+let rn = [6, 7, 8, 9, 10];
+console.log(rn);
+let names = ['Alice', 'Bob', 'Charlie'];
+console.log(names);
+let couples;
+couples = [1, 'Alice'];
+couples = [2, 'Bob'];
+couples = [3, 'Charlie'];
+console.log(couples);
+var colosr;
+(function (colosr) {
+    colosr[colosr["Red"] = 0] = "Red";
+    colosr[colosr["Green"] = 1] = "Green";
+    colosr[colosr["Blue"] = 2] = "Blue";
+})(colosr || (colosr = {}));
+;
+let c = colosr.Green;
+console.log(c);
+console.log(colosr[0]);
+let randomValue = 10;
+randomValue = 'Hello';
+console.log(randomValue);

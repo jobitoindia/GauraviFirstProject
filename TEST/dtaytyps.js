@@ -1,0 +1,13 @@
+let age = 25;
+console.log(age);
+let per = 9007199254740991n;
+console.log(per);
+let isActive = true;
+console.log(isActive);
+let personName = "SHREE";
+console.log(personName);
+console.log(`Hello ${personName}`);
+// console.log(`My age is ${age} and my name is ${personName}`);
+// console.log(`My percentage is ${per} and my name is ${personName} and I am active: ${isActive}`);
+console.log('the name of the person is ' + personName + ' and his age is ' + age + ' and his percentage is ' + per + ' and he is active: ' + isActive);
+export {};
